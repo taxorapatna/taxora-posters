@@ -1,0 +1,5 @@
+{
+ "slug": "w20261201-gst-invoice-checklist",
+ "tag": "GST · ITR · TDS",
+ "body": "<span class=\"kick\">GST Invoice Checklist</span><h1>GST bill बना रहे हैं?<br><em>ये details ज़रूर हों</em></h1><div class=\"grid\"><div>GSTIN<small>आपका + buyer (registered)</small></div><div>Invoice No.<small>Serial, max 16 अक्षर</small></div><div>Date<small>Invoice की तारीख</small></div><div>HSN Code<small>Goods / services code</small></div><div>Tax Rate & Amount<small>CGST+SGST या IGST</small></div><div>Place of Supply<small>Inter-state में State नाम</small></div></div><p class=\"note\">गलत bill से buyer के ITC में दिक्कत आ सकती है</p>"
+}
